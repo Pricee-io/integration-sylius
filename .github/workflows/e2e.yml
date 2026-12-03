@@ -20,6 +20,11 @@ jobs:
       matrix:
         sylius: ["~2.1.0", "~2.2.0"]
 
+    env:
+      # Every Sylius 2.1.x release has security advisories, which Composer refuses
+      # by default: allowed in CI only, to keep testing the oldest supported version.
+      COMPOSER_POLICY_ADVISORIES_BLOCK: "0"
+
     steps:
       - uses: actions/checkout@v7
 
