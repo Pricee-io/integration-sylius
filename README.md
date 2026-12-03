@@ -13,6 +13,7 @@
 
 - PHP 8.2 or higher
 - Sylius 2.1 or higher
+- Sylius's own storefront (Shop bundle): headless setups, with a separate front end, are not supported yet
 
 ## Installation
 
